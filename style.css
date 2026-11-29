@@ -73,14 +73,14 @@ button {
   font-weight: 600;
   font-size: 1.05rem;
   color: #fff;
-  background: var(--accent);
+  background: #16a34a;
   border: none;
   border-radius: 12px;
   padding: 0.9rem 1.25rem;
   cursor: pointer;
   transition: background 0.2s, transform 0.1s;
 }
-button:hover { background: var(--accent-dark); }
+button:hover { background: #15803d; }
 button:active { transform: scale(0.98); }
 
 .message {
