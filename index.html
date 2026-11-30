@@ -3,36 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rik – Business Management Student</title>
-  <meta name="description" content="Rik, Business Management student at UCLL (Belgium) – Erasmus BW 2026, Riga.">
+  <title>Rik – Business Management Student · Erasmus BW 2026</title>
+  <meta name="description" content="Meet Rik: third-year Business Management student at UCLL (Belgium), Chiro leader and football player, at Erasmus BW 2026 in Riga.">
+
+  <!-- How the link looks when shared (WhatsApp, Facebook, LinkedIn) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hi, I'm Rik">
+  <meta property="og:description" content="Business Management student at UCLL, Chiro leader and football player. Nice to meet you at Erasmus BW 2026 in Riga!">
+  <meta property="og:image" content="rik.jpg">
+  <meta name="twitter:card" content="summary">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="card">
-    <p class="tag">Erasmus BW 2026 · Riga</p>
 
-    <!-- Change your name here -->
-    <h1>Hi, I'm <span class="accent">Rik</span></h1>
+    <!-- Intro -->
+    <header class="hero reveal">
+      <button type="button" class="photo-btn" id="photoBtn" aria-label="Enlarge Rik's photo">
+        <img class="photo" src="rik.jpg" alt="Portrait of Rik, smiling, in a navy Chiro hoodie" width="120" height="120">
+        <span class="zoom-hint" aria-hidden="true">🔍</span>
+      </button>
+      <div>
+        <p class="tag">Erasmus BW 2026 · Riga</p>
+        <h1>Hi, I'm <span class="accent">Rik</span></h1>
+        <p class="subtitle">Business Management student · numbers, people &amp; events</p>
+      </div>
+    </header>
 
-    <!-- Change your introduction here -->
-    <p class="intro">
+    <p class="intro reveal">
       I'm a third-year Business Management student at UCLL in Belgium.
-      I'm interested in accounting, strategy and sales, and I like turning
-      ideas into concrete plans. This week I'm learning how to use AI to build
-      and launch business ideas online.
+      I like being among people, I'm good with numbers and I stay calm when
+      things get busy. This week in Riga I'm using AI to build and launch a real business idea.
     </p>
 
-    <ul class="facts">
-      <li><strong>Study</strong> Business Management</li>
-      <li><strong>School</strong> UCLL, Belgium</li>
-      <li><strong>Course</strong> Erasmus BW 2026</li>
-    </ul>
+    <!-- Skills -->
+    <section class="reveal" aria-labelledby="skills-title">
+      <h2 id="skills-title">What I'm good at</h2>
+      <div class="skills">
+        <div class="skill"><span class="icon" aria-hidden="true">📊</span><strong>Numbers</strong><span>Budgets, calculations and spreadsheets</span></div>
+        <div class="skill"><span class="icon" aria-hidden="true">🧘</span><strong>Calm under pressure</strong><span>Busy bar, crowded event, no panic</span></div>
+        <div class="skill"><span class="icon" aria-hidden="true">💬</span><strong>People &amp; sales</strong><span>I like talking to people face to face</span></div>
+        <div class="skill"><span class="icon" aria-hidden="true">🤝</span><strong>Teamwork</strong><span>A good joke, high standards, always helping</span></div>
+      </div>
+    </section>
 
-    <button id="helloBtn" type="button">Say hello 👋</button>
-    <p id="message" class="message" aria-live="polite"></p>
+    <!-- About -->
+    <section class="reveal" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <ul class="about">
+        <li><span class="icon" aria-hidden="true">⛺</span><span><strong>Chiro leader</strong> for the fourth year: every Sunday, plus events like a fun run, a food day and a quiz.</span></li>
+        <li><span class="icon" aria-hidden="true">⚽</span><span><strong>Football</strong> with my team, and swimming or go-karting with friends.</span></li>
+        <li><span class="icon" aria-hidden="true">🍺</span><span><strong>Café job</strong> behind the bar, where I help run the place on busy nights.</span></li>
+        <li><span class="icon" aria-hidden="true">🚗</span><span><strong>Next up:</strong> a sales internship at a car dealer.</span></li>
+      </ul>
+
+      <ul class="facts">
+        <li><strong>Study</strong> <span>Business Management</span></li>
+        <li><strong>School</strong> <span>UCLL, Belgium</span></li>
+        <li><strong>Course</strong> <span>Erasmus BW 2026</span></li>
+      </ul>
+    </section>
+
+    <!-- Fun button -->
+    <div class="reveal">
+      <button id="helloBtn" type="button" class="btn btn-hello">Say hello 👋</button>
+      <p id="message" class="message" aria-live="polite"></p>
+    </div>
   </main>
 
   <footer>Made with Claude Code · Erasmus BW 2026</footer>
+
+  <!-- Enlarged photo (opens when you click the profile photo) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Rik's photo, enlarged" hidden>
+    <img src="rik.jpg" alt="Portrait of Rik, smiling, in a navy Chiro hoodie">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo">✕</button>
+  </div>
 
   <script src="script.js"></script>
 </body>

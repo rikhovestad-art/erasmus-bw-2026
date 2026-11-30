@@ -21,3 +21,30 @@ button.addEventListener("click", () => {
     message.classList.add("show");
   }, 100);
 });
+
+// Click the profile photo to see it bigger
+const photoBtn = document.getElementById("photoBtn");
+const lightbox = document.getElementById("lightbox");
+const lightboxClose = document.getElementById("lightboxClose");
+
+function openPhoto() {
+  lightbox.hidden = false;
+  document.body.classList.add("no-scroll");
+  lightboxClose.focus();
+}
+
+function closePhoto() {
+  lightbox.hidden = true;
+  document.body.classList.remove("no-scroll");
+  photoBtn.focus();
+}
+
+photoBtn.addEventListener("click", openPhoto);
+lightboxClose.addEventListener("click", closePhoto);
+// clicking anywhere outside the photo also closes it
+lightbox.addEventListener("click", (e) => {
+  if (e.target === lightbox) closePhoto();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !lightbox.hidden) closePhoto();
+});
